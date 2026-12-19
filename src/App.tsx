@@ -7,6 +7,7 @@ import HowWeWork from "./components/HowWeWork";
 import Intro from "./components/Intro";
 import Navbar from "./components/Navbar";
 import OurWorks from "./components/OurWorks";
+import Products from "./components/Products";
 import ScrollProgress from "./components/ScrollProgress";
 import Services from "./components/Services";
 import StatsStrip from "./components/StatsStrip";
@@ -46,6 +47,7 @@ export default function App() {
                   <StatsStrip />
                   <Services />
                   <OurWorks />
+                  <Products />
                   <HowWeWork />
                   <Testimonials />
                   <Faq />
